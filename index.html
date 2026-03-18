@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1d17" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Green Theory" />
+  <title>Green Theory | Luca Workout</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" fill="currentColor"/></symbol>
+      <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M2 9h3v6H2V9zm4-2h2v10H6V7zm10 0h2v10h-2V7zm3 2h3v6h-3V9zM8 10h8v4H8v-4z" fill="currentColor"/></symbol>
+      <symbol id="i-history" viewBox="0 0 24 24"><path d="M12 5a7 7 0 1 1-6.1 3.57H3V6h2.57A10 10 0 1 0 12 2v3Zm-1 2h2v6l4 2-1 1.73L11 14V7Z" fill="currentColor"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M7 2h2v3h6V2h2v3h2a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2V2Zm12 8H5v10h14V10Z" fill="currentColor"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24"><path d="m12 2 2.1.53.5 2.15a7.95 7.95 0 0 1 1.55.9l2.1-.67 1.49 1.5-.67 2.09c.34.48.64 1 .89 1.55l2.15.5L22 12l-.53 2.1-2.15.5a7.95 7.95 0 0 1-.9 1.55l.67 2.1-1.5 1.49-2.09-.67c-.48.34-1 .64-1.55.89l-.5 2.15L12 22l-2.1-.53-.5-2.15a7.95 7.95 0 0 1-1.55-.9l-2.1.67-1.49-1.5.67-2.09a7.95 7.95 0 0 1-.89-1.55l-2.15-.5L2 12l.53-2.1 2.15-.5c.25-.55.55-1.07.9-1.55l-.67-2.1 1.5-1.49 2.09.67c.48-.34 1-.64 1.55-.89l.5-2.15L12 2Zm0 6.5A3.5 3.5 0 1 0 12 15.5 3.5 3.5 0 0 0 12 8.5Z" fill="currentColor"/></symbol>
+      <symbol id="i-flame" viewBox="0 0 24 24"><path d="M13.5 2c1.1 3.4.57 5.44-1.4 7.42-1.3 1.3-2.32 2.26-2.32 4.08a3.72 3.72 0 0 0 7.44 0c0-1.44-.76-2.62-2.01-4.06-.94-1.1-1.8-2.38-1.71-7.44ZM12 9.7c3.27 2.16 5 4.52 5 7.2A5 5 0 0 1 7 16.9c0-1.98 1.03-3.84 2.8-5.42A9.35 9.35 0 0 0 12 9.7Z" fill="currentColor"/></symbol>
+      <symbol id="i-trend" viewBox="0 0 24 24"><path d="M4 17.5V20h16v-2.5H4Zm1.5-2.5 4.5-4.5 3 3L19 7.5V11h2V4h-7v2h3.5L13 10.5l-3-3L4 13.5 5.5 15Z" fill="currentColor"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10h-2a8 8 0 1 1-2.34-5.66l1.42-1.42A9.95 9.95 0 0 0 12 2Zm0 5a5 5 0 1 0 5 5h-2a3 3 0 1 1-3-3V7Zm8.5-4L12 11.5V14h2.5L23 5.5 20.5 3Z" fill="currentColor"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7V4Z" fill="currentColor"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M11 3h2v9.17l2.59-2.58L17 11l-5 5-5-5 1.41-1.41L11 12.17V3Zm-6 14h14v4H5v-4Z" fill="currentColor"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="m12 8.83 2.59 2.58L16 10l-4-4-4 4 1.41 1.41L11 8.83V17h2V8.83ZM5 19h14v2H5v-2Z" fill="currentColor"/></symbol>
+      <symbol id="i-stopwatch" viewBox="0 0 24 24"><path d="M9 1h6v2H9V1Zm3 5a8 8 0 1 0 8 8 8 8 0 0 0-8-8Zm0-3a11 11 0 1 1-11 11A11 11 0 0 1 12 3Zm1 5v5.17l3.24 1.88-1 1.73L11 14V8Z" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+  <div class="ambient ambient-c"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="brand-card ios-card">
+          <div class="brand-row">
+            <div class="app-icon-wrap"><img src="icons/icon-192.png" alt="App icon" class="app-icon" /></div>
+            <div>
+              <div class="brand-pill">Green Theory</div>
+              <h1>Luca Workout</h1>
+            </div>
+          </div>
+          <p class="muted">Allenamento premium in stile Green Theory: design più luxury, focus assoluto sui progressi, timer, storico e calendario.</p>
+          <div class="hero-tags">
+            <span class="mini-tag"><svg><use href="#i-flame"></use></svg> Green Theory</span>
+            <span class="mini-tag"><svg><use href="#i-trend"></use></svg> Progressione</span>
+            <span class="mini-tag"><svg><use href="#i-target"></use></svg> 90 kg</span>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <button class="nav-btn active" data-view="dashboard"><svg class="nav-svg"><use href="#i-home"></use></svg><span>Home</span></button>
+          <button class="nav-btn" data-view="workout"><svg class="nav-svg"><use href="#i-dumbbell"></use></svg><span>Workout</span></button>
+          <button class="nav-btn" data-view="history"><svg class="nav-svg"><use href="#i-history"></use></svg><span>Storico</span></button>
+          <button class="nav-btn" data-view="calendar"><svg class="nav-svg"><use href="#i-calendar"></use></svg><span>Calendario</span></button>
+          <button class="nav-btn" data-view="settings"><svg class="nav-svg"><use href="#i-gear"></use></svg><span>Setup</span></button>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="exportBtn" class="secondary icon-btn"><svg><use href="#i-download"></use></svg><span>Esporta backup</span></button>
+        <label class="file-label secondary icon-btn">
+          <svg><use href="#i-upload"></use></svg><span>Importa backup</span>
+          <input type="file" id="importFile" accept="application/json" hidden />
+        </label>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section id="dashboard" class="view active">
+        <div class="hero-card ios-card">
+          <div>
+            <div class="eyebrow">Protocollo</div>
+            <h2>Costruire massa con metodo, eleganza e progressione costante</h2>
+            <p class="muted">Segna ogni set, controlla i progressi e lascia che l’app ti suggerisca i prossimi carichi in una dashboard dal feeling più premium e motivante.</p>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-chip premium-chip"><span class="metric-label">Split</span><strong>3 giorni</strong></div>
+            <div class="metric-chip premium-chip"><span class="metric-label">Focus</span><strong>Big lift + ipertrofia</strong></div>
+          </div>
+        </div>
+
+        <div class="glass-strip">
+          <div class="strip-item"><svg><use href="#i-dumbbell"></use></svg><span>Programma già caricato</span></div>
+          <div class="strip-item"><svg><use href="#i-stopwatch"></use></svg><span>Rest timer integrato</span></div>
+          <div class="strip-item"><svg><use href="#i-calendar"></use></svg><span>Calendario sessioni</span></div>
+        </div>
+
+        <div class="header-row compact-header">
+          <div>
+            <h2>Dashboard</h2>
+            <p class="muted">Panoramica rapida della settimana e target successivi.</p>
+          </div>
+          <div class="card compact floating-card ios-card body-card">
+            <div class="muted">Peso corporeo</div>
+            <div class="bodyweight-row">
+              <input id="bodyweightInput" type="number" step="0.1" placeholder="78.5" />
+              <button id="saveBodyweightBtn" class="primary">Salva</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid two">
+          <div class="card elevated ios-card">
+            <div class="card-title-row"><h3>Questa settimana</h3><span class="tiny-pill">live</span></div>
+            <div id="weeklySummary" class="stats-grid"></div>
+          </div>
+          <div class="card elevated ios-card">
+            <div class="card-title-row"><h3>Prossimi carichi consigliati</h3><span class="tiny-pill gold">auto</span></div>
+            <div id="suggestionsList" class="list-stack"></div>
+          </div>
+        </div>
+
+        <div class="grid two">
+          <div class="card elevated ios-card">
+            <div class="card-title-row"><h3>Andamento peso corporeo</h3><span class="tiny-pill">kg</span></div>
+            <div id="bodyweightHistory" class="list-stack"></div>
+          </div>
+          <div class="card elevated ios-card">
+            <div class="card-title-row"><h3>Funzioni incluse</h3><span class="tiny-pill">pro</span></div>
+            <ul class="feature-list nicer-list">
+              <li>Allenamenti preimpostati già inseriti</li>
+              <li>Modifica libera di esercizi, serie, reps e rest</li>
+              <li>Carico consigliato automatico esercizio per esercizio</li>
+              <li>Storico completo settimana per settimana</li>
+              <li>Backup JSON e ripristino in un tocco</li>
+              <li>Grafica ottimizzata per iPhone e GitHub Pages</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="workout" class="view">
+        <div class="header-row">
+          <div>
+            <h2>Allenamento</h2>
+            <p class="muted">Log set per set, timer recupero e modifica rapida della scheda.</p>
+          </div>
+          <div class="header-actions stack-mobile">
+            <select id="daySelector"></select>
+            <button id="addExerciseBtn" class="primary icon-inline"><svg><use href="#i-plus"></use></svg><span>Aggiungi esercizio</span></button>
+          </div>
+        </div>
+        <div id="workoutEditor" class="list-stack"></div>
+        <div class="sticky-actions">
+          <button id="saveSessionBtn" class="primary large-cta">Salva sessione di oggi</button>
+        </div>
+      </section>
+
+      <section id="history" class="view">
+        <div class="header-row">
+          <div>
+            <h2>Storico</h2>
+            <p class="muted">Tutti i pesi registrati, consultabili al volo.</p>
+          </div>
+          <div class="header-actions">
+            <input id="historySearch" type="text" placeholder="Cerca esercizio..." />
+          </div>
+        </div>
+        <div class="card elevated ios-card"><div id="historyContent"></div></div>
+      </section>
+
+      <section id="calendar" class="view">
+        <div class="header-row">
+          <div>
+            <h2>Calendario</h2>
+            <p class="muted">Controlla facilmente quando hai salvato le sessioni.</p>
+          </div>
+          <div class="header-actions calendar-controls">
+            <button id="prevMonthBtn" class="secondary">◀</button>
+            <div id="calendarTitle" class="calendar-title"></div>
+            <button id="nextMonthBtn" class="secondary">▶</button>
+          </div>
+        </div>
+        <div class="card elevated ios-card"><div class="calendar-grid" id="calendarGrid"></div></div>
+        <div class="card elevated ios-card">
+          <h3>Dettaglio giorno</h3>
+          <div id="calendarDayDetails" class="list-stack muted">Seleziona un giorno.</div>
+        </div>
+      </section>
+
+      <section id="settings" class="view">
+        <div class="header-row">
+          <div>
+            <h2>Impostazioni</h2>
+            <p class="muted">Regola gli incrementi automatici in base alla tua progressione.</p>
+          </div>
+        </div>
+        <div class="grid two">
+          <div class="card elevated ios-card">
+            <h3>Incrementi automatici</h3>
+            <label>Parte superiore (kg)
+              <input id="upperIncrement" type="number" step="0.5" />
+            </label>
+            <label>Parte inferiore (kg)
+              <input id="lowerIncrement" type="number" step="0.5" />
+            </label>
+            <label>Isolamenti / manubri (kg)
+              <input id="isolationIncrement" type="number" step="0.5" />
+            </label>
+            <button id="saveSettingsBtn" class="primary">Salva impostazioni</button>
+          </div>
+          <div class="card elevated ios-card">
+            <h3>Come lavora l'algoritmo</h3>
+            <ul class="feature-list nicer-list">
+              <li>Chiudi il target con buona tecnica: il peso sale.</li>
+              <li>Se resti vicino al target: mantiene il carico.</li>
+              <li>Se resti molto sotto: propone un mini deload.</li>
+              <li>Upper, lower e isolamenti hanno incrementi separati.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="exerciseDialog">
+    <form method="dialog" id="exerciseForm">
+      <h3 id="exerciseDialogTitle">Nuovo esercizio</h3>
+      <label>Nome esercizio
+        <input id="exerciseName" required />
+      </label>
+      <label>Serie
+        <input id="exerciseSets" type="number" min="1" required />
+      </label>
+      <label>Ripetizioni target
+        <input id="exerciseReps" type="number" min="1" required />
+      </label>
+      <label>Recupero (secondi)
+        <input id="exerciseRest" type="number" min="15" step="15" required />
+      </label>
+      <label>Categoria
+        <select id="exerciseCategory">
+          <option value="upper">Upper</option>
+          <option value="lower">Lower</option>
+          <option value="isolation">Isolation</option>
+        </select>
+      </label>
+      <div class="dialog-actions">
+        <button value="cancel" class="secondary" type="button" id="cancelDialogBtn">Annulla</button>
+        <button id="submitExerciseBtn" class="primary" type="submit">Salva</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+    }
+  </script>
+</body>
+</html>
